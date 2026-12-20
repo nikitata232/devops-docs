@@ -13,4 +13,4 @@
 
 Адрес сайта — https://nikitata232.github.io/devops-docs/
 
-[Диагностика](missing-page.md)
+[Диагностика](runbook.md)

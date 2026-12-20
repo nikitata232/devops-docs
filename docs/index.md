@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес сайта — https://nikitata232.github.io/devops-docs/
+
+[Диагностика](missing-page.md)
